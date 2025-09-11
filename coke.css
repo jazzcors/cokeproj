@@ -14,10 +14,6 @@ body {
   width: auto;
 }
 
-.head {
-  background-color: white;
-}
-
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -35,6 +31,7 @@ body {
   color: #ff0000;
   font-weight: bold;
   text-decoration: none;
+  font-size: 1rem;
 }
 
 .nav-links a:hover {
@@ -89,9 +86,9 @@ button:hover {
 .circle {
   position: absolute;
   right: -20%;
-  bottom: -55%;
-  width: 900px;
-  height: 900px;
+  bottom: -50%;
+  width: 600px;
+  height: 600px;
   background: #ff0000;
   border-radius: 100%;
   rotate: -25deg;
@@ -100,9 +97,9 @@ button:hover {
 
 .coke-can {
   position: absolute;
-  right: 5%;
-  top: 10%;
-  height: 600px;
+  right: 10%;
+  top: 20%;
+  height: 300px;
   z-index: 2;
 }
 
@@ -204,4 +201,121 @@ button:hover {
 .bottle-caption button:hover {
   background: black;
   transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    height: 100vh;
+    padding: 2rem;
+  }
+
+  .circle {
+    position: absolute;
+    bottom: -200px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 500px;
+    height: 500px;
+    background: #ff0000;
+    border-radius: 50%;
+    z-index: 1;
+  }
+
+  .coke-can {
+    position: absolute;
+    bottom: -50%;
+    left: 50%;
+    transform: translateY(30%) translateX(-50%);
+    height: 280px;
+    z-index: 2;
+  }
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    width: 100%;
+  }
+
+  .content h1 {
+    font-size: clamp(2rem, 5vw, 4rem);
+    margin-bottom: 10px;
+  }
+
+  .content p {
+    font-size: clamp(1rem, 3vw, 2rem);
+    margin-bottom: 15px;
+  }
+
+  button {
+    padding: 10px 25px;
+    font-size: clamp(1rem, 2vw, 1.5rem);
+  }
+
+  .evolution {
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .evolution h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+
+  .evolution p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+
+  .bottle-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .bottle-box {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .bottle-box img {
+    height: 200px;
+    object-fit: contain;
+  }
+
+  .bottle-caption h4 {
+    font-size: 0.8rem;
+  }
+
+  .bottle-caption h3 {
+    font-size: 1.1rem;
+  }
+
+  .bottle-caption p {
+    font-size: 0.9rem;
+  }
+
+  .bottle-caption button {
+    padding: 5px 0;
+    font-size: 0.8rem;
+  }
+
+  .navbar {
+    padding: 10px 20px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 1rem;
+  }
 }
